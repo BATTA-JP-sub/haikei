@@ -1,8 +1,10 @@
 {
-  "api": 1,
-  "icon": "icon.png",
-  "id": "haikei",
+  "id": "ground_video",
+  "name": "Ground Video Player",
+  "version": "1.0.0",
+  "description": "地図範囲の地面にPNG映像を再生します",
+  "authors": ["User"],
   "main": "main.lua",
-  "name": "haikei",
-  "version": "1.0.0"
+  "api": 1,
+  "minecraft": ["26.4"]
 }
