@@ -1,0 +1,8 @@
+{
+  "api": 1,
+  "icon": "icon.png",
+  "id": "unko",
+  "main": "main.lua",
+  "name": "unko",
+  "version": "1.0.0"
+}
